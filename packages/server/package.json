@@ -27,7 +27,7 @@
     "@ants/agent-browser-core": "workspace:*",
     "@ants/agent-storage": "workspace:*",
     "hono": "^4.7.11",
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@hono/node-server": "^1.14.2",
